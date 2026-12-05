@@ -9,8 +9,9 @@
 </g>
 <g filter="url(#filter2_d_21000_33656)">
 <path d="M81.2903 46H62.7096C61.2232 46 60 47.264 60 48.8V71.2C60 72.736 61.2232 74 62.7096 74H81.2903C82.7768 74 84 72.736 84 71.2V48.8C84 47.264 82.7768 46 81.2903 46ZM81.6775 71.2C81.6775 71.424 81.5071 71.6 81.2903 71.6H62.7096C62.4929 71.6 62.3225 71.424 62.3225 71.2V48.8C62.3225 48.576 62.4929 48.4 62.7096 48.4H81.2903C81.5071 48.4 81.6775 48.576 81.6775 48.8V71.2ZM73.5484 67.4C73.5484 68.2799 72.8516 68.9999 72 68.9999C71.1484 68.9999 70.4516 68.2799 70.4516 67.4C70.4516 66.52 71.1484 65.8 72 65.8C72.8516 65.8 73.5484 66.52 73.5484 67.4Z" fill="url(#paint2_linear_21000_33656)"/>
-<path d="M81.6753 71.2004C81.6753 71.4244 81.5049 71.6004 81.2881 71.6004H62.7074C62.4907 71.6004 62.3203 71.4244 62.3203 71.2004V48.8004C62.3203 48.5764 62.4907 48.4004 62.7074 48.4004H81.2881C81.5049 48.4004 81.6753 48.5764 81.6753 48.8004V71.2004ZM71.9978 69.0003C72.8494 69.0003 73.5462 68.2803 73.5462 67.4004C73.5462 66.5204 72.8494 65.8004 71.9978 65.8004C71.1462 65.8004 70.4494 66.5204 70.4494 67.4004C70.4494 68.2803 71.1462 69.0003 71.9978 69.0003Z" fill-rule="evenodd" clip-rule="evenodd" fill="#000E2D"/>
+<rect x="62" y="48" width="20" height="24" rx="0.8" fill="#000E2D"/>
 </g>
+<circle cx="72" cy="68.5" r="1.25" fill="url(#paint3_linear_21000_33656)"/>
 <defs>
 <filter id="filter0_d_21000_33656" x="20" y="25" width="52" height="47.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
@@ -51,6 +52,10 @@
 <stop offset="1" stop-color="#00FF9F"/>
 </linearGradient>
 <linearGradient id="paint2_linear_21000_33656" x1="72" y1="46" x2="72" y2="74" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00FFFF"/>
+<stop offset="1" stop-color="#00FF9F"/>
+</linearGradient>
+<linearGradient id="paint3_linear_21000_33656" x1="72.5224" y1="67.5635" x2="71.5194" y2="69.3991" gradientUnits="userSpaceOnUse">
 <stop stop-color="#00FFFF"/>
 <stop offset="1" stop-color="#00FF9F"/>
 </linearGradient>
