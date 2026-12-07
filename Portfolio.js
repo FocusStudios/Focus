@@ -23,39 +23,39 @@ const Sections = document.querySelectorAll("nav span");
 const Containers = document.querySelectorAll(".project-container .Container");
 
 const services = [
-  {img: "Icons/Code.svg", title: "Code", text: "Convert UI/UX designs into HTML, CSS and JS Code"},
-  {img: "Icons/Create.svg", title: "Create", text: "Create UI elements such as carousels and nav bars"},
-  {img: "Icons/Responsive.svg", title: "Responsive", text: "Fully responsive layouts for all devices"},
-  {img: "Icons/Enhance.svg", title: "Enhance", text: "Deliver smooth and accessible user experience"},
-  {img: "Icons/Animation.svg", title: "Animation", text: "Eye-catching animations that bring designs to life"},
-  {img: "Icons/Maintainace.svg", title: "Maintainace", text: "Code maintainance and performance optimization"}
+    { img: "Icons/Code.svg", title: "Code", text: "Convert UI/UX designs into HTML, CSS and JS Code" },
+    { img: "Icons/Create.svg", title: "Create", text: "Create UI elements such as carousels and nav bars" },
+    { img: "Icons/Responsive.svg", title: "Responsive", text: "Fully responsive layouts for all devices" },
+    { img: "Icons/Enhance.svg", title: "Enhance", text: "Deliver smooth and accessible user experience" },
+    { img: "Icons/Animation.svg", title: "Animation", text: "Eye-catching animations that bring designs to life" },
+    { img: "Icons/Maintainace.svg", title: "Maintainace", text: "Code maintainance and performance optimization" }
 ];
 
 const languages = ["HTML", "CSS", "JavaScript"];
 
 const features = [
-  {img: "Icons/Diamond.svg", title: "Unique Design", text: "Stand out with creative and modern designs."},
-  {img: "Icons/Idea.svg", title: "Creative Ideas", text: "Turning your ideas into beautiful digital experiences."},
-  {img: "Icons/Customize.svg", title: "Custom Design", text: "Tailored solutions that fit your vision and needs."},
-  {img: "Icons/Scalable.svg", title: "Scalable Code", text: "Clean, flexible code that grows with your project."},
-  {img: "Icons/OnTime.svg", title: "On Time Delivery", text: "High quality results, on time, every time."},
-  {img: "Icons/ShakeHands.svg", title: "Client Support", text: "Your success is our priority, always here to help."}
+    { img: "Icons/Diamond.svg", title: "Unique Design", text: "Stand out with creative and modern designs." },
+    { img: "Icons/Idea.svg", title: "Creative Ideas", text: "Turning your ideas into beautiful digital experiences." },
+    { img: "Icons/Customize.svg", title: "Custom Design", text: "Tailored solutions that fit your vision and needs." },
+    { img: "Icons/Scalable.svg", title: "Scalable Code", text: "Clean, flexible code that grows with your project." },
+    { img: "Icons/OnTime.svg", title: "On Time Delivery", text: "High quality results, on time, every time." },
+    { img: "Icons/ShakeHands.svg", title: "Client Support", text: "Your success is our priority, always here to help." }
 ];
 
 const reviews = [
-  {name: "Daniel Carter", text: "Focus delivered clean, responsive code that perfectly matched our designs and worked smoothly across all devices.", img: "Icons/person1.png"},
-  {name: "Ryan Parker", text: "Turning our designs into code was effortless. The result was clean, responsive, well-structured, and ready to use across different devices.", img: "Icons/person2.png"},
-  {name: "Sarah Collins", text: "Focus combines design and development expertise, delivering high-quality code while preserving every detail of our UI/UX concepts.", img: "Icons/person3.png"},
-  {name: "Michael Turner", text: "Our UI designs were transformed into polished, responsive code with excellent attention to detail and a smooth user experience.", img: "Icons/person4.png"},
-  {name: "Emily Johnson", text: "Focus delivered accurate, scalable front-end code with perfect layouts, animations, and interactions. A great design-to-code choice.", img: "Icons/person5.png"},
-  {name: "Jessica Brown", text: "The design-to-code process was incredibly smooth. The final HTML, CSS, and JavaScript perfectly matched our UI designs.", img: "Icons/person6.png"}
+    { name: "Daniel Carter", text: "Focus delivered clean, responsive code that perfectly matched our designs and worked smoothly across all devices.", img: "Icons/person1.png" },
+    { name: "Ryan Parker", text: "Turning our designs into code was effortless. The result was clean, responsive, well-structured, and ready to use across different devices.", img: "Icons/person2.png" },
+    { name: "Sarah Collins", text: "Focus combines design and development expertise, delivering high-quality code while preserving every detail of our UI/UX concepts.", img: "Icons/person3.png" },
+    { name: "Michael Turner", text: "Our UI designs were transformed into polished, responsive code with excellent attention to detail and a smooth user experience.", img: "Icons/person4.png" },
+    { name: "Emily Johnson", text: "Focus delivered accurate, scalable front-end code with perfect layouts, animations, and interactions. A great design-to-code choice.", img: "Icons/person5.png" },
+    { name: "Jessica Brown", text: "The design-to-code process was incredibly smooth. The final HTML, CSS, and JavaScript perfectly matched our UI designs.", img: "Icons/person6.png" }
 ];
 
 
 // Services
-services.forEach((service,index) => {
+services.forEach((service, index) => {
 
-Section2.querySelector("ul").innerHTML += `
+    Section2.querySelector("ul").innerHTML += `
 
 <li style="--i:${index};">
 
@@ -79,7 +79,7 @@ Section2.querySelector("ul").innerHTML += `
 // Languages
 languages.forEach(language => {
 
-Section3.innerHTML += `
+    Section3.innerHTML += `
 
 <div class="path-container">
 
@@ -102,9 +102,9 @@ Section3.innerHTML += `
 
 
 //features
-features.forEach((feature,index) => {
+features.forEach((feature, index) => {
 
-Section4.querySelector("ul").innerHTML += `
+    Section4.querySelector("ul").innerHTML += `
 
 <li style="--i:${index};">
 
@@ -124,7 +124,7 @@ Section4.querySelector("ul").innerHTML += `
 // Reviews
 reviews.forEach(review => {
 
- Section5.querySelector("ul").innerHTML += `
+    Section5.querySelector("ul").innerHTML += `
 
   <li>
 
@@ -164,66 +164,66 @@ const textPs = document.querySelectorAll('.logo-container .percentage');
 // Projects
 const Carousel = [
 
-  { link: "https://focusstudios.github.io/Carousel/HotelCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/HotelCarousel.html", title: "Basic Carousel - Style 1" },
-  { link: "https://focusstudios.github.io/Carousel/TeamCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/TeamCarousel.html", title: "Basic Carousel - Style 2" },
-  { link: "https://focusstudios.github.io/Carousel/MovieCarousel1.html", demo: "https://focusstudios.github.io/Carousel-Demo/MovieCarousel.html", title: "Infinite Carousel" },
-  { link: "https://focusstudios.github.io/Carousel/RoseCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/RoseCarousel.html", title: "Slides - Style 1" },
-  { link: "https://focusstudios.github.io/Carousel/WatchCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/WatchCarousel.html", title: "Slides - Style 2" },
-  { link: "https://focusstudios.github.io/Carousel/BookCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/BookCarousel.html", title: "Slides - Style 3" },
-  { link: "https://focusstudios.github.io/Carousel/IcecreamCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/IcecreamCarousel.html", title: "Circular Carousel" },
-  { link: "https://focusstudios.github.io/Carousel/ProductCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/ProductCarousel.html", title: "Rotating Carousel" },
-  { link: "https://focusstudios.github.io/Carousel/CourseCarousel1.html", demo: "https://focusstudios.github.io/Carousel-Demo/CourseCarousel.html", title: "Image Slider - Style 1" },
-  { link: "https://focusstudios.github.io/Carousel/ShoesCarousel1.html", demo: "https://focusstudios.github.io/Carousel-Demo/ShoesCarousel.html", title: "Image Slider - Style 2" },
-  { link: "https://focusstudios.github.io/Carousel/OfferCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/OfferCarousel.html", title: "3D Slider" },
-  { link: "https://focusstudios.github.io/Carousel/PhotoCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/PhotoCarousel.html", title: "Swiper - Cards" }
+    { link: "https://focusstudios.github.io/Carousel/HotelCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/HotelCarousel.html", title: "Basic Carousel - Style 1" },
+    { link: "https://focusstudios.github.io/Carousel/TeamCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/TeamCarousel.html", title: "Basic Carousel - Style 2" },
+    { link: "https://focusstudios.github.io/Carousel/MovieCarousel1.html", demo: "https://focusstudios.github.io/Carousel-Demo/MovieCarousel.html", title: "Infinite Carousel" },
+    { link: "https://focusstudios.github.io/Carousel/RoseCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/RoseCarousel.html", title: "Slides - Style 1" },
+    { link: "https://focusstudios.github.io/Carousel/WatchCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/WatchCarousel.html", title: "Slides - Style 2" },
+    { link: "https://focusstudios.github.io/Carousel/BookCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/BookCarousel.html", title: "Slides - Style 3" },
+    { link: "https://focusstudios.github.io/Carousel/IcecreamCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/IcecreamCarousel.html", title: "Circular Carousel" },
+    { link: "https://focusstudios.github.io/Carousel/ProductCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/ProductCarousel.html", title: "Rotating Carousel" },
+    { link: "https://focusstudios.github.io/Carousel/CourseCarousel1.html", demo: "https://focusstudios.github.io/Carousel-Demo/CourseCarousel.html", title: "Image Slider - Style 1" },
+    { link: "https://focusstudios.github.io/Carousel/ShoesCarousel1.html", demo: "https://focusstudios.github.io/Carousel-Demo/ShoesCarousel.html", title: "Image Slider - Style 2" },
+    { link: "https://focusstudios.github.io/Carousel/OfferCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/OfferCarousel.html", title: "3D Slider" },
+    { link: "https://focusstudios.github.io/Carousel/PhotoCarousel.html", demo: "https://focusstudios.github.io/Carousel-Demo/PhotoCarousel.html", title: "Swiper - Cards" }
 
 ]
 
 const BottomNavbar = [
 
-  { link: "https://focusstudios.github.io/BottomNavbar/Dynamic.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Dynamic.html", title: "Dynamic" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Diamond.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Diamond.html", title: "Diamond" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Bouncy.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Bouncy.html", title: "Bouncy" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Shadow.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Shadow.html", title: "Shadow" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Gentle.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Gentle.html", title: "Gentle" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Marshmallow.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Marshmallow.html", title: "Marshmallow" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Lamp.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Lamp.html", title: "Lamp" },
-  { link: "https://focusstudios.github.io/BottomNavbar/Liquid.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Liquid.html", title: "Liquid" }
+    { link: "https://focusstudios.github.io/BottomNavbar/Dynamic.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Dynamic.html", title: "Dynamic" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Diamond.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Diamond.html", title: "Diamond" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Bouncy.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Bouncy.html", title: "Bouncy" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Shadow.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Shadow.html", title: "Shadow" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Gentle.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Gentle.html", title: "Gentle" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Marshmallow.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Marshmallow.html", title: "Marshmallow" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Lamp.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Lamp.html", title: "Lamp" },
+    { link: "https://focusstudios.github.io/BottomNavbar/Liquid.html", demo: "https://focusstudios.github.io/BottomNavbar-Demo/Liquid.html", title: "Liquid" }
 
 ]
 
 const SideNavbar = [
 
-  { link: "https://focusstudios.github.io/SideNavbar/GlowEffect.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/GlowEffect.html", title: "Glow Effect" },
-  { link: "https://focusstudios.github.io/SideNavbar/ShadowEffect.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/ShadowEffect.html", title: "Shadow Effect" },
-  { link: "https://focusstudios.github.io/SideNavbar/Glassmorphism.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/Glassmorphism.html", title: "Glassmorphism Effect" },
-  { link: "https://focusstudios.github.io/SideNavbar/LightDark.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/LightDark.html", title: "Light & Dark Mode" },
-  { link: "https://focusstudios.github.io/SideNavbar/SmartHome.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/SmartHome.html", title: "Smart Home App" },
-  { link: "https://focusstudios.github.io/SideNavbar/Neumorphism.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/Neumorphism.html", title: "Neumorphism Effect" }
+    { link: "https://focusstudios.github.io/SideNavbar/GlowEffect.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/GlowEffect.html", title: "Glow Effect" },
+    { link: "https://focusstudios.github.io/SideNavbar/ShadowEffect.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/ShadowEffect.html", title: "Shadow Effect" },
+    { link: "https://focusstudios.github.io/SideNavbar/Glassmorphism.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/Glassmorphism.html", title: "Glassmorphism Effect" },
+    { link: "https://focusstudios.github.io/SideNavbar/LightDark.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/LightDark.html", title: "Light & Dark Mode" },
+    { link: "https://focusstudios.github.io/SideNavbar/SmartHome.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/SmartHome.html", title: "Smart Home App" },
+    { link: "https://focusstudios.github.io/SideNavbar/Neumorphism.html", demo: "https://focusstudios.github.io/SideNavbar-Demo/Neumorphism.html", title: "Neumorphism Effect" }
 
 ]
 
 const LandingPage = [
 
-  { link: "https://focusstudios.github.io/LandingPage/Skincare.html", demo: "https://focusstudios.github.io/LandingPage/Skincare-Demo.html", title: "Skincare Landing Page" },
-  { link: "https://focusstudios.github.io/LandingPage/Burger.html", demo: "https://focusstudios.github.io/LandingPage/Burger-Demo.html", title: "Burger Landing Page" },
+    { link: "https://focusstudios.github.io/LandingPage/Skincare.html", demo: "https://focusstudios.github.io/LandingPage/Skincare-Demo.html", title: "Skincare Landing Page" },
+    { link: "https://focusstudios.github.io/LandingPage/Burger.html", demo: "https://focusstudios.github.io/LandingPage/Burger-Demo.html", title: "Burger Landing Page" },
 
 ]
 
 const lists = [
-  
-  { data: Carousel, element: Containers[0] },
-  { data: BottomNavbar, element: Containers[1] },
-  { data: SideNavbar, element: Containers[2] },
-  { data: LandingPage, element: Containers[3] }
+
+    { data: Carousel, element: Containers[0] },
+    { data: BottomNavbar, element: Containers[1] },
+    { data: SideNavbar, element: Containers[2] },
+    { data: LandingPage, element: Containers[3] }
 
 ];
 
 lists.forEach(list => {
 
-  list.data.forEach(item => {
+    list.data.forEach(item => {
 
-    list.element.innerHTML += `
+        list.element.innerHTML += `
 
     <li>
    
@@ -236,7 +236,7 @@ lists.forEach(list => {
     </li>
 
     `;
-  });
+    });
 
 });
 
@@ -256,67 +256,67 @@ let MaxScrollLeft = Section5.querySelector(".carousel-container").scrollWidth - 
 
 function onScroll() {
 
- if (triggered) return;
+    if (triggered) return;
 
- if (LogoContainer.scrollTop >= Header.offsetHeight + Section1.offsetHeight + 0.4 * Section2.offsetHeight) {
+    if (LogoContainer.scrollTop >= Header.offsetHeight + Section1.offsetHeight + 0.4 * Section2.offsetHeight) {
 
-   triggered = true;
+        triggered = true;
 
-   // start animation
-   setInterval(() => {animate();},10);
-      
- }
+        // start animation
+        setInterval(() => { animate(); }, 10);
+
+    }
 
 }
 
 function animate() {
 
- if (current1 <= target1) {
+    if (current1 <= target1) {
 
-   const offset = circumference - (current1 / 100) * circumference;
-   progresss[0].style.strokeDashoffset = offset;
-   textPs[0].textContent = current1 + '%';
-   current1++;
-    
- }
+        const offset = circumference - (current1 / 100) * circumference;
+        progresss[0].style.strokeDashoffset = offset;
+        textPs[0].textContent = current1 + '%';
+        current1++;
 
- if (current2 <= target2) {
+    }
 
-   const offset = circumference - (current2 / 100) * circumference;
-   progresss[1].style.strokeDashoffset = offset;
-   textPs[1].textContent = current2 + '%';
-   current2++;
-    
- }
+    if (current2 <= target2) {
 
- if (current3 <= target3) {
-   
-   const offset = circumference - (current3 / 100) * circumference;
-   progresss[2].style.strokeDashoffset = offset;
-   textPs[2].textContent = current3 + '%';
-   current3++;
-    
- }
+        const offset = circumference - (current2 / 100) * circumference;
+        progresss[1].style.strokeDashoffset = offset;
+        textPs[1].textContent = current2 + '%';
+        current2++;
+
+    }
+
+    if (current3 <= target3) {
+
+        const offset = circumference - (current3 / 100) * circumference;
+        progresss[2].style.strokeDashoffset = offset;
+        textPs[2].textContent = current3 + '%';
+        current3++;
+
+    }
 
 }
 
 // Show Sections
-LogoContainer.addEventListener("scroll",() => {
+LogoContainer.addEventListener("scroll", () => {
 
- if(LogoContainer.scrollTop >= 0.5 * Header.offsetHeight){Section1.style.opacity="1";}
+    if (LogoContainer.scrollTop >= 0.5 * Header.offsetHeight) { Section1.style.opacity = "1"; }
 
- if(LogoContainer.scrollTop >= Header.offsetHeight + 0.3 * Section1.offsetHeight){
+    if (LogoContainer.scrollTop >= Header.offsetHeight + 0.3 * Section1.offsetHeight) {
 
-    Section2.style.opacity="1";
+        Section2.style.opacity = "1";
 
-    Section2.querySelectorAll("li").forEach((Item,index) => {
-     Item.style.animation = "Show5 0.5s ease forwards";
-     Section2.querySelectorAll("li")[index].style.animationDelay = `${index * 0.2}s`;
-    });
+        Section2.querySelectorAll("li").forEach((Item, index) => {
+            Item.style.animation = "Show5 0.5s ease forwards";
+            Section2.querySelectorAll("li")[index].style.animationDelay = `${index * 0.2}s`;
+        });
 
- }
+    }
 
- onScroll();
+    onScroll();
 
 });
 
@@ -324,33 +324,33 @@ rect = glass.getBoundingClientRect();
 
 function updateDimensions() {
 
- MaxScrollLeft = Section5.querySelector(".carousel-container").scrollWidth - Section5.querySelector(".carousel-container").clientWidth;
+    MaxScrollLeft = Section5.querySelector(".carousel-container").scrollWidth - Section5.querySelector(".carousel-container").clientWidth;
 
- // Touch or mouse setup
- if ("ontouchstart" in document.documentElement) {
+    // Touch or mouse setup
+    if ("ontouchstart" in document.documentElement) {
 
-   ProjectContainer.classList.replace("mouse","touch");
+        ProjectContainer.classList.replace("mouse", "touch");
 
- } else {
+    } else {
 
-   ProjectContainer.classList.replace("touch","mouse");
+        ProjectContainer.classList.replace("touch", "mouse");
 
- }
+    }
 
-// Clip path position
-if(window.innerWidth > window.innerHeight){Y = window.innerWidth;}else{Y = window.innerHeight;}
+    // Clip path position
+    if (window.innerWidth > window.innerHeight) { Y = window.innerWidth; } else { Y = window.innerHeight; }
 
-if(ProjectContainer.classList.contains("active")){
-    
- ProjectContainer.style.clipPath=`circle(${Y}px at 50vw 50vh)`;
+    if (ProjectContainer.classList.contains("active")) {
 
-}else{
+        ProjectContainer.style.clipPath = `circle(${Y}px at 50vw 50vh)`;
 
- rect = glass.getBoundingClientRect();
+    } else {
 
- ProjectContainer.style.clipPath=`circle(9.5px at ${rect.x + 5}px ${rect.y + 11}px)`;
+        rect = glass.getBoundingClientRect();
 
-}
+        ProjectContainer.style.clipPath = `circle(9.5px at ${rect.x + 5}px ${rect.y + 11}px)`;
+
+    }
 
 }
 
@@ -361,137 +361,137 @@ updateDimensions();
 window.addEventListener("resize", updateDimensions);
 LogoContainer.addEventListener("scroll", updateDimensions);
 
-Button.addEventListener("click",() => {
-  
-  logo.classList.add("active");
-  ProjectContainer.querySelector(".wrapper").classList.add("active");
+Button.addEventListener("click", () => {
 
-  setTimeout(() => {
-    
-   ProjectContainer.classList.add("active");
-   updateDimensions();
+    logo.classList.add("active");
+    ProjectContainer.querySelector(".wrapper").classList.add("active");
 
-  },800);
-  
-  audio1.play();
+    setTimeout(() => {
+
+        ProjectContainer.classList.add("active");
+        updateDimensions();
+
+    }, 800);
+
+    audio1.play();
 
 });
 
-Back.addEventListener("click",() => {
+Back.addEventListener("click", () => {
 
-  ProjectContainer.classList.remove("active");
-  updateDimensions();
+    ProjectContainer.classList.remove("active");
+    updateDimensions();
 
-  setTimeout(() => {
-    
-   logo.classList.remove("active");
-   ProjectContainer.querySelector(".wrapper").classList.remove("active");
-  
-  },600);
+    setTimeout(() => {
 
-  audio2.play();
+        logo.classList.remove("active");
+        ProjectContainer.querySelector(".wrapper").classList.remove("active");
+
+    }, 600);
+
+    audio2.play();
 
 });
 
 
 // Carousel
-Section5.querySelector(".carousel-container").addEventListener("scroll",() => {
+Section5.querySelector(".carousel-container").addEventListener("scroll", () => {
 
- if(Section5.querySelector(".carousel-container").scrollLeft <= 20){
-   
-   Section5.querySelector(".carousel-wrapper .left").classList.remove("active");
- 
- }else{
-   
-   Section5.querySelector(".carousel-wrapper .left").classList.add("active");
- 
- }
-  
- if(Section5.querySelector(".carousel-container").scrollLeft >= MaxScrollLeft - 20){
-   
-   Section5.querySelector(".carousel-wrapper .right").classList.remove("active");
- 
- }else{
-   
-   Section5.querySelector(".carousel-wrapper .right").classList.add("active");
- 
- }
+    if (Section5.querySelector(".carousel-container").scrollLeft <= 20) {
 
-});
+        Section5.querySelector(".carousel-wrapper .left").classList.remove("active");
 
-Section5.querySelector(".carousel-wrapper .left").addEventListener("click",() => {
+    } else {
 
- Section5.querySelector(".carousel-container").scrollLeft -= 310;
+        Section5.querySelector(".carousel-wrapper .left").classList.add("active");
+
+    }
+
+    if (Section5.querySelector(".carousel-container").scrollLeft >= MaxScrollLeft - 20) {
+
+        Section5.querySelector(".carousel-wrapper .right").classList.remove("active");
+
+    } else {
+
+        Section5.querySelector(".carousel-wrapper .right").classList.add("active");
+
+    }
 
 });
 
+Section5.querySelector(".carousel-wrapper .left").addEventListener("click", () => {
 
-Section5.querySelector(".carousel-wrapper .right").addEventListener("click",() => {
+    Section5.querySelector(".carousel-container").scrollLeft -= 310;
 
- Section5.querySelector(".carousel-container").scrollLeft += 310;
+});
+
+
+Section5.querySelector(".carousel-wrapper .right").addEventListener("click", () => {
+
+    Section5.querySelector(".carousel-container").scrollLeft += 310;
 
 });
 
 
 // Dragging Navbar
-if(ProjectContainer.classList.contains("mouse")){
+if (ProjectContainer.classList.contains("mouse")) {
 
-let isDragging = false, startX, startScrollLeft;
+    let isDragging = false, startX, startScrollLeft;
 
-const dragStart = (e) => {
-  isDragging = true;
-  Navbar.classList.add("dragging");
-  startX = e.pageX;
-  startScrollLeft = Navbar.scrollLeft;
-};
+    const dragStart = (e) => {
+        isDragging = true;
+        Navbar.classList.add("dragging");
+        startX = e.pageX;
+        startScrollLeft = Navbar.scrollLeft;
+    };
 
-const dragging = (e) => {
-  if (!isDragging) return;
-  e.preventDefault(); // Prevent text/image selection
-  Navbar.scrollLeft = startScrollLeft - (e.pageX - startX);
-};
+    const dragging = (e) => {
+        if (!isDragging) return;
+        e.preventDefault(); // Prevent text/image selection
+        Navbar.scrollLeft = startScrollLeft - (e.pageX - startX);
+    };
 
-const dragStop = () => {
-  isDragging = false;
-  Navbar.classList.remove("dragging");
-};
+    const dragStop = () => {
+        isDragging = false;
+        Navbar.classList.remove("dragging");
+    };
 
-Navbar.addEventListener("mousedown", dragStart);
-Navbar.addEventListener("mousemove", dragging);
-Navbar.addEventListener("mouseup", dragStop);
-Navbar.addEventListener("mouseleave", dragStop);
+    Navbar.addEventListener("mousedown", dragStart);
+    Navbar.addEventListener("mousemove", dragging);
+    Navbar.addEventListener("mouseup", dragStop);
+    Navbar.addEventListener("mouseleave", dragStop);
 
 }
 
 
 // Clicking on Navbar sections
-Sections.forEach((Section,index) => {
+Sections.forEach((Section, index) => {
 
-Section.addEventListener("click", () => {
+    Section.addEventListener("click", () => {
 
-Sections.forEach(Section => Section.classList.remove("active"));
+        Sections.forEach(Section => Section.classList.remove("active"));
 
-Containers.forEach((Container,i) => {
-  
-  Container.classList.remove("active");
+        Containers.forEach((Container, i) => {
 
-  if(i !== index){
+            Container.classList.remove("active");
 
-    setTimeout(() => {
-      
-      Container.querySelectorAll("li").forEach(element => {element.style.display = "none";});
-    
-    },600);
+            if (i !== index) {
 
-  }
+                setTimeout(() => {
 
-});
+                    Container.querySelectorAll("li").forEach(element => { element.style.display = "none"; });
 
-Section.classList.add("active");
+                }, 600);
 
-Containers[index].querySelectorAll("li").forEach(element => {element.style.display = "flex";});
-Containers[index].classList.add("active");
+            }
 
-});
+        });
+
+        Section.classList.add("active");
+
+        Containers[index].querySelectorAll("li").forEach(element => { element.style.display = "flex"; });
+        Containers[index].classList.add("active");
+
+    });
 
 });
